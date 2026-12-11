@@ -1,0 +1,14 @@
+{
+  "name": "seenbeomlee-harness",
+  "description": "Harness engineering kit for Claude Code projects (study notes + reusable plugin)",
+  "owner": {
+    "name": "seenbeomlee"
+  },
+  "plugins": [
+    {
+      "name": "harness-kit",
+      "description": "Reusable harness engineering kit for Claude Code projects",
+      "source": "./"
+    }
+  ]
+}

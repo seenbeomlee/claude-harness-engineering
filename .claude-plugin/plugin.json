@@ -1,0 +1,10 @@
+{
+  "name": "harness-kit",
+  "description": "Reusable harness engineering kit: progress handoff, harness review, planner/evaluator agents, and a session-start progress hook",
+  "author": {
+    "name": "seenbeomlee",
+    "url": "https://github.com/seenbeomlee"
+  },
+  "homepage": "https://github.com/seenbeomlee/claude-harness-engineering",
+  "license": "MIT"
+}

@@ -1,0 +1,20 @@
+# CLAUDE.md
+
+<!-- Keep this short. Move rarely-needed detail into .claude/skills/ (progressive disclosure). -->
+
+## Project
+- 무엇을 만드는 프로젝트인지 1~2줄로 적는다.
+
+## Commands
+- Build: `...`
+- Test: `...`   <!-- definition of done: this must pass -->
+- Lint/format: `...`
+
+## Workflow
+- 작업 시작 시 `claude-progress.md`와 `git log --oneline -10`을 확인한다.
+- 기능 하나가 끝날 때마다 테스트로 검증하고 커밋한다.
+- 세션 종료 전에 `/harness-kit:progress-handoff`로 인계 파일을 갱신한다.
+- 품질이 중요한 결과물은 `harness-kit:evaluator` 서브에이전트로 독립 검증한다.
+
+## Conventions
+- (코드 스타일, 디렉터리 규칙, 금지 사항 등 이 프로젝트에만 해당하는 것만 적는다)
