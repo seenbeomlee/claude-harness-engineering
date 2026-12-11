@@ -11,6 +11,10 @@
   - 공식 문서의 핵심 문장은 영어 원문으로 짧게 인용한다.
 - 단순 작업 보고(커밋 완료, 파일 생성 등)는 한국어만 써도 된다.
 
+## 학습 세션
+- 세션을 시작하면 SessionStart 훅(`.claude/scripts/study-status.sh`)이 진도 한 줄과 다음 명령어를 표시한다. 진도는 `STUDY_PLAN.md` 체크박스로 계산한다.
+- 학습은 `/study`(`.claude/skills/study/`)로 한 항목씩 진행한다. 사용자가 "다음", "이어서"라고 하면 `/study` 절차를 따른다.
+
 ## 작업 규칙
 - 자료를 조사할 때는 Anthropic 공식 자료(anthropic.com/engineering, code.claude.com/docs, platform.claude.com/docs, github.com/anthropics)를 우선한다. 새 링크는 `docs/resources.md`에 날짜와 함께 추가한다.
 - 주차별 노트는 `docs/0N-<topic>.md`에 둔다. 각 노트는 `요약 / 핵심 인용(영어 원문) / 내 프로젝트에 적용할 점 / Key terms` 구조로 쓴다.
